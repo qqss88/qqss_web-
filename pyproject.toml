@@ -1,0 +1,9 @@
+[project]
+name = "qqss-web"
+version = "0.1.0"
+description = "Personal website built with Flask"
+requires-python = ">=3.9"
+dependencies = [
+    "flask>=3.0.0",
+]
+

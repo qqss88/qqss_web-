@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Personal Website{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Teacher Sun's Website</h1>
+            <p class="hero-subtitle">I'm a developer passionate about creating amazing digital experiences</p>
+            <div class="hero-buttons">
+                <a href="{{ url_for('about') }}" class="btn btn-primary">Learn More</a>
+                <a href="{{ url_for('contact') }}" class="btn btn-secondary">Get in Touch</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container">
+        <h2 class="section-title">What I Do</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">💻</div>
+                <h3>Web Development</h3>
+                <p>Building modern, responsive web applications with the latest technologies</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>Creating beautiful and intuitive user interfaces that users love</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚀</div>
+                <h3>Full Stack</h3>
+                <p>End-to-end development from frontend to backend and everything in between</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

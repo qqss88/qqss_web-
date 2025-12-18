@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block title %}Projects - Personal Website{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1>My Projects</h1>
+        <p>Some of the work I've been working on</p>
+    </div>
+</section>
+
+<section class="projects-content">
+    <div class="container">
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="placeholder-project">Project 1</div>
+                </div>
+                <div class="project-info">
+                    <h3>Web Application</h3>
+                    <p>A full-stack web application built with Flask and modern frontend technologies.</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Flask</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="placeholder-project">Project 2</div>
+                </div>
+                <div class="project-info">
+                    <h3>Mobile App</h3>
+                    <p>A responsive mobile application with a clean and intuitive user interface.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <div class="placeholder-project">Project 3</div>
+                </div>
+                <div class="project-info">
+                    <h3>API Service</h3>
+                    <p>A RESTful API service with comprehensive documentation and testing.</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">PostgreSQL</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
